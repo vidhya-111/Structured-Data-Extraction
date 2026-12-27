@@ -1,0 +1,4 @@
+pydantic
+pymupdf
+pytest
+python-dateutil
